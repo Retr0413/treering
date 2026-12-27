@@ -78,3 +78,7 @@ node .claude/skills/verify/scripts/verify.mjs check --all
 ## 開発
 
 `npm test` で `verify.mjs` のテストを動かす。`example/` は試すための小さな注文アプリ（`npm start`、http://127.0.0.1:4310）。
+
+## ライセンス
+
+[MIT](LICENSE)
