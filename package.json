@@ -1,5 +1,5 @@
 {
-  "name": "verify-harness",
+  "name": "treering",
   "private": true,
   "type": "module",
   "engines": { "node": ">=20.11" },

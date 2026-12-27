@@ -1,6 +1,8 @@
-# verify-harness（仮の名前）
+# treering
 
-Claude CodeとCodexから呼び出して、Webアプリの変更が頼まれたとおりに動くかを確かめるSkill。確かめるたびに、プロジェクトの検証ノートとPlaywrightのテストが育つ。
+使うほど育つ、AIのための検証ハーネス。
+
+Claude CodeとCodexから呼び出して、Webアプリの変更が頼まれたとおりに動くかを、実際のブラウザで確かめる。確かめるたびに、木の年輪（tree ring）のように、プロジェクトの検証ノートとPlaywrightのテストが1つずつ増えていく。
 
 - 一度確かめた操作はテストに残り、次からはAIなしで動く
 - 決まりや起動方法はノートに残り、Claude CodeとCodexの両方が使う
@@ -8,13 +10,17 @@ Claude CodeとCodexから呼び出して、Webアプリの変更が頼まれた�
 
 ## 入れ方
 
-使いたいリポジトリに、`skills/verify` をコピーする。
+```sh
+git clone https://github.com/Retr0413/treering.git
+```
+
+使いたいリポジトリの中で、`skills/verify` をコピーする。
 
 ```sh
 # Claude Code
-mkdir -p .claude/skills && cp -R ~/Projects/verify-harness/skills/verify .claude/skills/
+mkdir -p .claude/skills && cp -R <cloneした場所>/skills/verify .claude/skills/
 # Codex
-mkdir -p .agents/skills && cp -R ~/Projects/verify-harness/skills/verify .agents/skills/
+mkdir -p .agents/skills && cp -R <cloneした場所>/skills/verify .agents/skills/
 ```
 
 要るもの: Node.js 20.11以上、Git。Playwrightは初回に `.verify/` の中へ入り、プロジェクトの依存には混ざらない。
